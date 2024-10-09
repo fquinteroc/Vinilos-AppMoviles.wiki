@@ -8,7 +8,7 @@
 | Flores Arango | Raymundo Martín | r.floresa@uniandes.edu.co | mflores831 |
 
 # Contenido
-## [Inception]
+## [Inception](inception)
 ## Sprint 1
 ## Sprint 2
 ## Sprint 3
