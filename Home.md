@@ -7,7 +7,11 @@
 | Coral Lozada | Danna | d.corall@uniandes.edu.co |
 | Flores Arango | Raymundo Martín | r.floresa@uniandes.edu.co |
 
+***
+
 **Reglas de trabajo definido por el equipo**  [Ver](Reglas-de-trabajo)
+
+***
 
 **Franja de reuniones (Lunes) / Ver reglas de trabajo** 
 |**Fecha**|**Hora**|**Comentario**|**Evidencia**|
