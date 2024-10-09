@@ -8,13 +8,13 @@
 | Flores Arango | Raymundo Martín | r.floresa@uniandes.edu.co |
 
 **Franja de reuniones (Lunes)**
-|**Fecha**|**Hora**|**Comentario**|
-|---|---|---|
-|09/10/2024|17:00|Programado|
-|14/10/2024|17:00|Programado|
-|21/10/2024|17:00|Programado|
-|28/10/2024|17:00|Programado|
-|04/11/2024|17:00|Programado|
-|11/11/2024|17:00|Programado|
-|18/11/2024|17:00|Programado|
-|25/11/2024|17:00|Programado|
+|**Fecha**|**Hora**|**Comentario**|**Evidencia**|
+|---|---|---|---|
+|09/10/2024|17:00|Programado||
+|14/10/2024|17:00|Programado||
+|21/10/2024|17:00|Programado||
+|28/10/2024|17:00|Programado||
+|04/11/2024|17:00|Programado||
+|11/11/2024|17:00|Programado||
+|18/11/2024|17:00|Programado||
+|25/11/2024|17:00|Programado||
