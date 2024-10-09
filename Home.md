@@ -16,7 +16,7 @@
 **Franja de reuniones (Lunes) / Ver reglas de trabajo** 
 |**Fecha**|**Hora**|**Comentario**|**Evidencia**|
 |---|---|---|---|
-|09/10/2024|17:00|Realizado|Ver video|
+|09/10/2024|17:30|Realizado|Ver video|
 |14/10/2024|17:00|Programado||
 |21/10/2024|17:00|Programado||
 |28/10/2024|17:00|Programado||
