@@ -2,7 +2,7 @@
 **Backlog del producto**
 |HU|Estimación PHU|Sprint|Diseño UX/UI|Tareas|
 |---|---|---|--|---|
-|01-Consultar catálogo de albúmes|5|1|[Prototipo](PrototipoHU01)|Diseñar el prototipo|
+|01-Consultar catálogo de albúmes|3|1|[Prototipo](PrototipoHU01)|Diseñar el prototipo|
 |||||Crear el listado|
 |||||Crear el modelo de BD|
 |||||Integración con el BackEnd siguiendo el patrón MVVM|
@@ -12,19 +12,19 @@
 |||||Integración con BackEnd con viewModel|
 |||||Pruebas Unitarias|
 |||||Pruebas de navegación|
-|03-Consultar el listado de artistas|5|2|Prototipo|Tarea 1|
+|03-Consultar el listado de artistas|3|2|Prototipo|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
 |04-Consultar la información detallada de un artista|5|2|Prototipo|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
-|05-Consultar listado de coleccionistas|5|2|Prototipo|Tarea 1|
+|05-Consultar listado de coleccionistas|3|2|Prototipo|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
 |06-Consultar la información detallada de coleccionistas|5|3|Prototipo|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
-|07-Crear un albúm|5|3|Prototipo|Tarea 1|
+|07-Crear un albúm|8|3|Prototipo|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
 |08-Asociar tracks con un albúm|5|3|Prototipo|Tarea 1|
