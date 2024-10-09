@@ -2,7 +2,7 @@
 **Backlog del producto**
 |HU|Estimación PHU|Sprint|Diseño UX/UI|Tareas|
 |---|---|---|--|---|
-|01-Consultar catálogo de albúmes|5|1|Prototipo|Tarea 1|
+|01-Consultar catálogo de albúmes|5|1|[Prototipo](PrototipoHU01|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
 |02-Consultar la información detallada de un albúm|5|1|Prototipo|Tarea 1|
