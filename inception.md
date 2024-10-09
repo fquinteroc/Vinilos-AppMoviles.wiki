@@ -5,7 +5,7 @@
 |01-Consultar catálogo de albúmes|5|1|[Prototipo](PrototipoHU01)|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
-|02-Consultar la información detallada de un albúm|5|1|Prototipo|Tarea 1|
+|02-Consultar la información detallada de un albúm|5|1|[Prototipo](PrototipoHU02)|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
 |03-Consultar el listado de artistas|5|2|Prototipo|Tarea 1|
