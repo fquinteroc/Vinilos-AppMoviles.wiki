@@ -8,22 +8,22 @@
 |02-Consultar la información detallada de un albúm|5|1|Tarea 1|
 ||||Tarea 2|
 ||||Tarea 3|
-|03-Consultar el listado de artistas|5|1|Tarea 1|
+|03-Consultar el listado de artistas|5|2|Tarea 1|
 ||||Tarea 2|
 ||||Tarea 3|
-|04-Consultar la información detallada de un artista|5|1|Tarea 1|
+|04-Consultar la información detallada de un artista|5|2|Tarea 1|
 ||||Tarea 2|
 ||||Tarea 3|
-|05-Consultar listado de coleccionistas|5|1|Tarea 1|
+|05-Consultar listado de coleccionistas|5|2|Tarea 1|
 ||||Tarea 2|
 ||||Tarea 3|
-|06-Consultar la información detallada de coleccionistas|5|1|Tarea 1|
+|06-Consultar la información detallada de coleccionistas|5|3|Tarea 1|
 ||||Tarea 2|
 ||||Tarea 3|
-|07-Crear un albúm|5|1|Tarea 1|
+|07-Crear un albúm|5|3|Tarea 1|
 ||||Tarea 2|
 ||||Tarea 3|
-|08-Asociar tracks con un albúm|5|1|Tarea 1|
+|08-Asociar tracks con un albúm|5|3|Tarea 1|
 ||||Tarea 2|
 ||||Tarea 3|
 
