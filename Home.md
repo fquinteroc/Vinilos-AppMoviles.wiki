@@ -7,7 +7,7 @@
 | Coral Lozada | Danna | d.corall@uniandes.edu.co |
 | Flores Arango | Raymundo Martín | r.floresa@uniandes.edu.co |
 
-**Franja de reuniones (Lunes)**
+**Franja de reuniones (Lunes) / Ver reglas de trabajo** 
 |**Fecha**|**Hora**|**Comentario**|**Evidencia**|
 |---|---|---|---|
 |09/10/2024|17:00|Realizado|Ver video|
