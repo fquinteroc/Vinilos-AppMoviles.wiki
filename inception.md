@@ -2,9 +2,10 @@
 **Backlog del producto**
 |HU|Estimación PHU|Sprint|Diseño UX/UI|Tareas|
 |---|---|---|--|---|
-|01-Consultar catálogo de albúmes|5|1|[Prototipo](PrototipoHU01)|Tarea 1|
-|||||Tarea 2|
-|||||Tarea 3|
+|01-Consultar catálogo de albúmes|5|1|[Prototipo](PrototipoHU01)|Crear el listado|
+|||||Crear el modelo de BD|
+|||||Integración con el BackEnd siguiendo el patrón MVVM|
+|||||Pruebas Unitarias|
 |02-Consultar la información detallada de un albúm|5|1|[Prototipo](PrototipoHU02)|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
