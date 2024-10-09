@@ -9,7 +9,7 @@
 
 ***
 
-**Reglas de trabajo definido por el equipo**  [Ver](Reglas-de-trabajo)
+**Reglas de trabajo definido por el equipo**  [Ver Contrato Equipo](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EcOJnoIanXdMnxnUXlMSuR4BZqZlduWhac6Rx4V3EOI92A?e=w2tvGm)
 
 ***
 
