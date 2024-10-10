@@ -19,10 +19,10 @@
 |||||Tarea 2|
 |||||Tarea 3|
 |05-Consultar listado de coleccionistas|3|2|[Prototipo](PrototipoHU05)|Diseñar el prototipo|
-|||||Diseñar la GUI|
-|||||Integración con BackEnd con viewModel|
+|||||Crear el listado|
+|||||Crear el modelo de BD|
+|||||Integración con el BackEnd siguiendo el patrón MVVM|
 |||||Pruebas Unitarias|
-|||||Pruebas de navegación|
 |06-Consultar la información detallada de coleccionistas|5|3|[Prototipo](PrototipoHU06)|Diseñar el prototipo|
 |||||Diseñar la GUI|
 |||||Integración con BackEnd con viewModel|
