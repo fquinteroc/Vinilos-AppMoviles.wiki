@@ -23,7 +23,7 @@
 |||||Integración con BackEnd con viewModel|
 |||||Pruebas Unitarias|
 |||||Pruebas de navegación|
-|06-Consultar la información detallada de coleccionistas|5|3|[Prototipo](PrototipoHU02)|Diseñar el prototipo|
+|06-Consultar la información detallada de coleccionistas|5|3|[Prototipo](PrototipoHU06)|Diseñar el prototipo|
 |||||Diseñar la GUI|
 |||||Integración con BackEnd con viewModel|
 |||||Pruebas Unitarias|
