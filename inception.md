@@ -18,12 +18,16 @@
 |04-Consultar la información detallada de un artista|5|2|Prototipo|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
-|05-Consultar listado de coleccionistas|3|2|Prototipo|Tarea 1|
-|||||Tarea 2|
-|||||Tarea 3|
-|06-Consultar la información detallada de coleccionistas|5|3|Prototipo|Tarea 1|
-|||||Tarea 2|
-|||||Tarea 3|
+|05-Consultar listado de coleccionistas|3|2|[Prototipo](PrototipoHU05)|Diseñar el prototipo|
+|||||Diseñar la GUI|
+|||||Integración con BackEnd con viewModel|
+|||||Pruebas Unitarias|
+|||||Pruebas de navegación|
+|06-Consultar la información detallada de coleccionistas|5|3|[Prototipo](PrototipoHU02)|Diseñar el prototipo|
+|||||Diseñar la GUI|
+|||||Integración con BackEnd con viewModel|
+|||||Pruebas Unitarias|
+|||||Pruebas de navegación|
 |07-Crear un albúm|8|3|Prototipo|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
