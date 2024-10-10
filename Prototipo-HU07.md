@@ -1,8 +1,6 @@
 |Prototipo | Ver    |
 |----------| -------|
-|![{54EFB20F-9EAA-4F9C-A036-B1563639346B}](https://github.com/user-attachments/assets/25bbe463-6b31-4c4f-8383-f686db7154a7)](PrototipoHU06)|[Nuevo Album](PrototipoHU07-1)|
-
-
+|![{3E045518-76FB-473F-A15F-B0FBD7628FBF}](https://github.com/user-attachments/assets/d9680789-40dd-4a60-8431-fb47a7d6d825)](PrototipoHU06)|[Nuevo Album](PrototipoHU07-1)|
 
 [Volver](Inception)
 
