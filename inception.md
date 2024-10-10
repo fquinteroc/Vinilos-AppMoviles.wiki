@@ -15,7 +15,7 @@
 |03-Consultar el listado de artistas|3|2|[Prototipo](PrototipoHU03)|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
-|04-Consultar la información detallada de un artista|5|2|Prototipo|Tarea 1|
+|04-Consultar la información detallada de un artista|5|2|[Prototipo](PrototipoHU04)|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
 |05-Consultar listado de coleccionistas|3|2|[Prototipo](PrototipoHU05)|Diseñar el prototipo|
