@@ -28,7 +28,7 @@
 |||||Integración con BackEnd con viewModel|
 |||||Pruebas Unitarias|
 |||||Pruebas de navegación|
-|07-Crear un albúm|8|3|Prototipo|Tarea 1|
+|07-Crear un álbum|8|3|[Prototipo](PrototipoHU07)|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
 |08-Asociar tracks con un albúm|5|3|Prototipo|Tarea 1|
