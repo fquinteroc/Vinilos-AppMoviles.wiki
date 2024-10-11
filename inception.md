@@ -31,7 +31,7 @@
 |07-Crear un álbum|8|3|[Prototipo](PrototipoHU07)|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
-|08-Asociar tracks con un albúm|5|3|[Prototipo](PrototipoHU08)|Tarea 1|
+|08-Asociar tracks con un álbum|5|3|[Prototipo](PrototipoHU08)|Tarea 1|
 |||||Tarea 2|
 |||||Tarea 3|
 
