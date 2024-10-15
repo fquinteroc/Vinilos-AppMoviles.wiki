@@ -1,4 +1,4 @@
-**Backlog del producto**
+**Sprint Backlog del producto**
 |HU|Estimación PHU|Sprint|Diseño UX/UI|Tareas|
 |---|---|---|--|---|
 |03-Consultar el listado de artistas|3|2|[Prototipo](PrototipoHU03)|Tarea 1|
