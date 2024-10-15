@@ -1,7 +1,7 @@
 **Sprint Backlog del producto**
 |HU|Estimación PHU|Sprint|Diseño UX/UI|Tareas|
 |---|---|---|--|---|
-|06-Consultar la información detallada de coleccionistas|5|3|[Prototipo](PrototipoHU06)|Diseñar el prototipo|
+|[06-Consultar la información detallada de coleccionistas](06-Consultar-la-información-detallada-de-coleccionistas|5|3|[Prototipo](PrototipoHU06)|Diseñar el prototipo|
 |||||Diseñar la GUI|
 |||||Integración con BackEnd con viewModel|
 |||||Pruebas Unitarias|
