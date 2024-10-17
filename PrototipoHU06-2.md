@@ -1,6 +1,6 @@
 |Prototipo | Ver |
 |---------|-----|
-|[![image](https://github.com/user-attachments/assets/91149d9f-a9c5-45d3-bb88-3ba0b942ffc9)](PrototipoHU05)|[Catalina - Albumes](PrototipoHU06)|
+|[![image](https://github.com/user-attachments/assets/05b49bff-d959-43ec-8122-bc939f32b228)](PrototipoHU05)|[Ana - Albumes](PrototipoHU06)|
 
 
 [Volver](Inception)
