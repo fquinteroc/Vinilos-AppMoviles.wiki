@@ -11,5 +11,9 @@
 |  | * Para cada álbum, se debe mostrar el valor y el estado; en una línea separada, se incluirán el nombre del álbum, el artista o grupo, seguido del género, y finalmente en otra línea separada ,una descripción del álbum. |
 |  | * En "Artistas", se deben listar los artistas organizados alfabéticamente por su nombre. |
 |  | * Para cada artista, se debe mostrar el nombre; en una línea separada, se incluirán, una descripción del artista. |
-| Mockup                   |                  | 
-| Prototipo | |
+| Mockup                   |   
+![image](https://github.com/user-attachments/assets/ebeadbc0-c78d-4a85-9f04-4d3fb683f513) 
+![image](https://github.com/user-attachments/assets/e4e17519-b820-4005-a593-1ceffa0c6dd0)
+
+               | 
+| Prototipo | [Prototipo](PrototipoHU06) |
