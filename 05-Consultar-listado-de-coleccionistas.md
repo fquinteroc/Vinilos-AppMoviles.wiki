@@ -9,6 +9,6 @@
 |  | * La lista debe estar organizada alfabéticamente por nombre del coleccionista |
 |  | * Cada nombre de coleccionista permite hacer clic |
 |  | * Se debe ver una fila con el nombre del coleccionista y su correo electrónico |
-| Mockup | |
+| Mockup | [Prototipo](PrototipoHU05) |
 | Prototipo | |
 
