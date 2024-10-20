@@ -33,12 +33,12 @@
 |||||Integración con Backend|
 |||||Pruebas Unitarias|
 |||||Pruebas funcionales y de interfaz|
-|[05-Consultar listado de coleccionistas](05-Consultar-listado-de-coleccionistas)|3|2|[Prototipo](PrototipoHU05)|Diseñar el prototipo|
+|[05-Consultar listado de coleccionistas](HU005-Consultar-listado-de-coleccionistas)|3|2|[Prototipo](PrototipoHU05)|Diseñar el prototipo|
 |||||Crear el listado|
 |||||Crear el modelo de BD|
 |||||Integración con el BackEnd siguiendo el patrón MVVM|
 |||||Pruebas Unitarias|
-|[06-Consultar la información detallada de coleccionistas](06-Consultar-la-información-detallada-de-coleccionistas)|5|3|[Prototipo](PrototipoHU06)|Diseñar el prototipo|
+|[06-Consultar la información detallada de coleccionistas](HU006-Consultar-la-información-detallada-de-coleccionistas)|5|3|[Prototipo](PrototipoHU06)|Diseñar el prototipo|
 |||||Diseñar la GUI|
 |||||Integración con BackEnd con viewModel|
 |||||Pruebas Unitarias|
