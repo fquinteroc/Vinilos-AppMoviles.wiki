@@ -12,7 +12,7 @@
 |||||Integración con BackEnd con viewModel|
 |||||Pruebas Unitarias|
 |||||Pruebas de navegación|
-|03-Consultar el listado de artistas|3|2|[Prototipo](PrototipoHU03)|Diseñar el prototipo|
+|[03-Consultar el listado de artistas](HU003-ConsultarListadoArtistas)|3|2|[Prototipo](PrototipoHU03)|Diseñar el prototipo|
 |||||Crear el listado|
 |||||Crear Modelo de datos|
 |||||Diseñar e implementar la interfaz|
