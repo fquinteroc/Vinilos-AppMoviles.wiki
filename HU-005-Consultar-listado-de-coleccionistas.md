@@ -1,6 +1,6 @@
 ## Historia de usuario detallada
 
-| Identificador           | HU05                   | 
+| Identificador           | HU005                   | 
 |-------------------------|--------------------------------| 
 | Nombre                  | Consultar listado de coleccionistas               | 
 | Descripción             | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese.  | 
@@ -9,4 +9,6 @@
 |  | * La lista debe estar organizada alfabéticamente por nombre del coleccionista |
 |  | * Cada nombre de coleccionista permite hacer clic |
 |  | * Se debe ver una fila con el nombre del coleccionista y su correo electrónico |
-| Autor                   | Danna Coral                 | 
+| Mockup | |
+| Prototipo | |
+
