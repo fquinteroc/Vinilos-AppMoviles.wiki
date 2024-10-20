@@ -8,9 +8,12 @@
 |||||Integración con Backend|
 |||||Pruebas Unitarias|
 |||||Pruebas funcionales y de interfaz|
-|[04-Consultar la información detallada de un artista](HU004-ConsultarDetalleArtista)|5|2|[Prototipo](PrototipoHU04)|Tarea 1|
-|||||Tarea 2|
-|||||Tarea 3|
+|[04-Consultar la información detallada de un artista](HU004-ConsultarDetalleArtista)|5|2|[Prototipo](PrototipoHU04)|Diseñar prototipo|
+|||||Definir el modelo de datos|
+|||||Diseñar e implementar la interfaz|
+|||||Integración con Backend|
+|||||Pruebas Unitarias|
+|||||Pruebas funcionales y de interfaz|
 |[05-Consultar listado de coleccionistas](05-Consultar-listado-de-coleccionistas)|3|2|[Prototipo](PrototipoHU05)|Diseñar el prototipo|
 |||||Crear el listado|
 |||||Crear el modelo de BD|
