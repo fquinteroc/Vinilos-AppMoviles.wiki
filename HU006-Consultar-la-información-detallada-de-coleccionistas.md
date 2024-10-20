@@ -1,4 +1,4 @@
-## Historia de usuario detallada
+## Detalle
 
 | Identificador           | HU06                   | 
 |-------------------------|--------------------------------| 
@@ -11,4 +11,5 @@
 |  | * Para cada álbum, se debe mostrar el valor y el estado; en una línea separada, se incluirán el nombre del álbum, el artista o grupo, seguido del género, y finalmente en otra línea separada ,una descripción del álbum. |
 |  | * En "Artistas", se deben listar los artistas organizados alfabéticamente por su nombre. |
 |  | * Para cada artista, se debe mostrar el nombre; en una línea separada, se incluirán, una descripción del artista. |
-| Autor                   | Danna Coral                 | 
+| Mockup                   |                  | 
+| Prototipo | |
