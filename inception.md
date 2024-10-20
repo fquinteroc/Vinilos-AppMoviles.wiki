@@ -19,7 +19,7 @@
 |||||Integración con Backend|
 |||||Pruebas Unitarias|
 |||||Pruebas funcionales y de interfaz|
-|04-Consultar la información detallada de un artista|5|2|[Prototipo](PrototipoHU04)|Diseñar prototipo|
+|[04-Consultar la información detallada de un artista](HU004-ConsultarDetalleArtista)|5|2|[Prototipo](PrototipoHU04)|Diseñar prototipo|
 |||||Definir el modelo de datos|
 |||||Diseñar e implementar la interfaz|
 |||||Integración con Backend|
