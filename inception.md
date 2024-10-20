@@ -38,7 +38,7 @@
 |||||Crear el modelo de BD|
 |||||Integración con el BackEnd siguiendo el patrón MVVM|
 |||||Pruebas Unitarias|
-|06-Consultar la información detallada de coleccionistas|5|3|[Prototipo](PrototipoHU06)|Diseñar el prototipo|
+|[06-Consultar la información detallada de coleccionistas](06-Consultar-la-información-detallada-de-coleccionistas)|5|3|[Prototipo](PrototipoHU06)|Diseñar el prototipo|
 |||||Diseñar la GUI|
 |||||Integración con BackEnd con viewModel|
 |||||Pruebas Unitarias|
