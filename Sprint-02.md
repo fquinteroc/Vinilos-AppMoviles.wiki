@@ -14,7 +14,7 @@
 |||||Integración con Backend|
 |||||Pruebas Unitarias|
 |||||Pruebas funcionales y de interfaz|
-|[05-Consultar listado de coleccionistas](05-Consultar-listado-de-coleccionistas)|3|2|[Prototipo](PrototipoHU05)|Diseñar el prototipo|
+|[05-Consultar listado de coleccionistas](HU005-Consultar-listado-de-coleccionistas)|3|2|[Prototipo](PrototipoHU05)|Diseñar el prototipo|
 |||||Crear el listado|
 |||||Crear el modelo de BD|
 |||||Integración con el BackEnd siguiendo el patrón MVVM|
