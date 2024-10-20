@@ -11,6 +11,8 @@
 | | - Si hay un error de red o falla la solicitud a la API, se debe mostrar un mensaje de error claro como "Error al cargar la información del artista, por favor intente de nuevo". |
 | | - Debe mostrarse un indicador de carga mientras se espera la respuesta del servidor. |
 | **Mockup**          |  [<img width="324" alt="image" src="https://github.com/user-attachments/assets/8a3202ca-b654-405a-bbd9-eda8e26215ee">](Inception)|[Álbumes](PrototipoHU04-1) |
+| | <img width="323" alt="image" src="https://github.com/user-attachments/assets/ae16cda7-fb8c-4f0e-b708-8ada8eee5a93"> |
+| | <img width="325" alt="image" src="https://github.com/user-attachments/assets/be80d479-71c4-446e-868c-dda200e7cbe4"> |
 | **Prototipo**       | [Prototipo](PrototipoHU04) |
 
 
