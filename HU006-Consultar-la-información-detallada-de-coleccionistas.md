@@ -13,6 +13,3 @@
 |  | * Para cada artista, se debe mostrar el nombre; en una línea separada, se incluirán, una descripción del artista. |
 | Mockup | ![image](https://github.com/user-attachments/assets/ebeadbc0-c78d-4a85-9f04-4d3fb683f513),![image](https://github.com/user-attachments/assets/e4e17519-b820-4005-a593-1ceffa0c6dd0)|
 |Prototipo | [Prototipo](PrototipoHU06)|
-
-               | 
-| Prototipo | [Prototipo](PrototipoHU06) |
