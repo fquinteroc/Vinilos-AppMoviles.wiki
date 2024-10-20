@@ -15,15 +15,6 @@
 | **Mockup**          |  ![image](https://github.com/user-attachments/assets/5b07a828-3f9e-4d68-982a-e899e2d0d93f) |
 | **Prototipo**       | [Prototipo](PrototipoHU03). |
 
-## Revisión
-| Criterio      | Comentario       | Realizado por |
-|---------------|------------------|---------------|
-| Completo      | | |
-| Consistente   | | |
-| Negociable    | | |
-| Valiosa       | | |
-| Estimable     | | |
-| Comprobable   | | |
 
 
 
