@@ -1,5 +1,13 @@
 # Inception
-**Backlog del producto**
+
+## Enlace a los Wireframes
+
+| Wireframe | Descripción                    |
+|---------------------|--------------------------------|
+| 🔗 [Enlace MarvelApp](https://marvelapp.com/prototype/cbfd0h5) | Prototipo interactivo de la aplicación móvil. |
+
+
+## Backlog del producto
 |HU|Estimación PHU|Sprint|Diseño UX/UI|Tareas|
 |---|---|---|--|---|
 |01-Consultar catálogo de albúmes|3|1|[Prototipo](PrototipoHU01)|Diseñar el prototipo|
