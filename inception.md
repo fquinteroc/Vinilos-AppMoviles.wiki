@@ -15,7 +15,7 @@
 |||||Crear el modelo de BD|
 |||||Integración con el BackEnd siguiendo el patrón MVVM|
 |||||Pruebas Unitarias|
-|02-Consultar la información detallada de un albúm|5|1|[Prototipo](PrototipoHU02)|Diseñar el prototipo|
+|[02-Consultar la información detallada de un albúm](HU002-Consultar-la-información-detallada-de-un-albúm)|5|1|[Prototipo](PrototipoHU02)|Diseñar el prototipo|
 |||||Diseñar la GUI vista detalle|
 |||||Integración con BackEnd con viewModel|
 |||||Pruebas Unitarias|
