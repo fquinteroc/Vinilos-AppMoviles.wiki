@@ -13,7 +13,7 @@
 | | - La navegación de regreso al listado debe estar habilitada desde la pantalla de detalles del álbum. |
 | | - Si el número de ábumes es elevado, el listado debe cargar de forma paginada o implementando scroll infinito para garantizar que la app mantenga un buen rendimiento. |
 | **Mockup**          | |
-| **Prototipo**       | |
+| **Prototipo**       | [Prototipo](PrototipoHU01) |
 
 
 
