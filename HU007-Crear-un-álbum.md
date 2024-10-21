@@ -3,7 +3,7 @@
 | Identificador           | HU07                 | 
 |-------------------------|--------------------------------| 
 | Nombre                  | Crear un álbum              | 
-| Descripción             | Como coleccionista quiero agregar tracks a un álbum para actualizar.  | 
+| Descripción             | Como coleccionista quiero agregar un álbum al listado.  | 
 | Criterios de aceptación | *  En la parte superior debe visualizarse el menú de hamburguesa. |
 |  | * En la parte superior de la pantalla se debe mostrar el nombre "nuevo Álbum" junto al ícono de lupa. |
 |  | * Se debe ver el campo "Nombre del álbum" que permite agregar el nombre del álbum |
