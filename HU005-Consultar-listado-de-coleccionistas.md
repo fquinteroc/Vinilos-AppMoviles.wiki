@@ -9,8 +9,16 @@
 |  | * La lista debe estar organizada alfabéticamente por nombre del coleccionista |
 |  | * Cada nombre de coleccionista permite hacer clic |
 |  | * Se debe ver una fila con el nombre del coleccionista y su correo electrónico |
-| Mockup | ![image](https://github.com/user-attachments/assets/8897e61b-32e8-4caa-9183-f4c1c1294ffd) |
-| Prototipo | [Prototipo](PrototipoHU05) |
+| | - Cada tarjeta debe tener un enlace para ver más información del coleccionista. |
+| | - El usuario debe poder desplazarse por el listado de coleccionistas       |
+| | - Si no hay artistas disponibles, debe mostrarse un mensaje como "No hay coleecionistas disponibles en este momento." |
+| | - Si hay un error de red o falla la solicitud a la API, se debe mostrar un mensaje de error claro como "Error al cargar los coleccionistas, por favor intente de nuevo." |
+| | - Debe mostrarse un indicador de carga mientras se espera la respuesta del servidor. |
+| | - La navegación de regreso al listado debe estar habilitada desde la pantalla de detalles del coleccionista. |
+| | - Si el número de coleccionistas es elevado, el listado debe cargar de forma paginada o implementando scroll infinito para garantizar que la app mantenga un buen rendimiento. |
+
+
+
 ###
 [Volver Inception](Inception)
 ###
