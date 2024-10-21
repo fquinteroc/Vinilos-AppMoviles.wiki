@@ -43,12 +43,16 @@
 |||||Integración con BackEnd con viewModel|
 |||||Pruebas Unitarias|
 |||||Pruebas de navegación|
-|07-Crear un álbum|8|3|[Prototipo](PrototipoHU07)|Tarea 1|
-|||||Tarea 2|
-|||||Tarea 3|
-|08-Asociar tracks con un álbum|5|3|[Prototipo](PrototipoHU08)|Tarea 1|
-|||||Tarea 2|
-|||||Tarea 3|
+|07-Crear un álbum|8|3|[Prototipo](PrototipoHU07)|Diseñar la GUI|
+|||||Integración con el bakcend|
+|||||Pruebas Unitarias|
+|||||Pruebas de navegación|
+|||||Persistencia de datos|
+|08-Asociar tracks con un álbum|5|3|[Prototipo](PrototipoHU08)|Diseñar la GUI|
+|||||Lógica de selección y asociación en BackEnd|
+|||||Pruebas Unitarias|
+|||||Pruebas de navegación|
+|||||Persistencia de datos|
 
 
 
