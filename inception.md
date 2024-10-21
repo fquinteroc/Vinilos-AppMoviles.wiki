@@ -52,7 +52,6 @@
 |||||Lógica de selección y asociación en BackEnd|
 |||||Pruebas Unitarias|
 |||||Pruebas de navegación|
-|||||Persistencia de datos|
 
 
 
