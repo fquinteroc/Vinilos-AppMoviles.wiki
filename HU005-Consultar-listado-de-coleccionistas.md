@@ -16,6 +16,8 @@
 | | - Debe mostrarse un indicador de carga mientras se espera la respuesta del servidor. |
 | | - La navegación de regreso al listado debe estar habilitada desde la pantalla de detalles del coleccionista. |
 | | - Si el número de coleccionistas es elevado, el listado debe cargar de forma paginada o implementando scroll infinito para garantizar que la app mantenga un buen rendimiento. |
+| Mokcup | |
+| Prototipo | |
 
 
 
