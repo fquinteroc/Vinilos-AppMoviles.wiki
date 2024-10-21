@@ -11,7 +11,7 @@
 | | - Si hay un error de red o falla la solicitud a la API, se debe mostrar un mensaje de error claro como "Error al cargar los álbumes, por favor intente de nuevo." |
 | | - Debe mostrarse un indicador de carga mientras se espera la respuesta del servidor. |
 | | - La navegación de regreso al listado debe estar habilitada desde la pantalla de detalles del álbum. |
-| | - Si el número de ábumes es elevado, el listado debe cargar de forma paginada o implementando scroll infinito para garantizar que la app mantenga un buen rendimiento. |
+| | - Si el número de álbumes es elevado, el listado debe cargar de forma paginada o implementando scroll infinito para garantizar que la app mantenga un buen rendimiento. |
 | **Mockup**          | ![image](https://github.com/user-attachments/assets/6ed50bd4-e0b0-4e44-a92e-5272b28c130a) |
 | **Prototipo**       | [Prototipo](PrototipoHU01) |
 
