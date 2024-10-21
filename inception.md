@@ -10,7 +10,7 @@
 ## Backlog del producto
 |HU|Estimación PHU|Sprint|Diseño UX/UI|Tareas|
 |---|---|---|--|---|
-|01-Consultar catálogo de albúmes|3|1|[Prototipo](PrototipoHU01)|Diseñar el prototipo|
+|[01-Consultar catálogo de albúmes](HU001-ConsultarCatálogoÁlbumes)|3|1|[Prototipo](PrototipoHU01)|Diseñar el prototipo|
 |||||Crear el listado|
 |||||Crear el modelo de BD|
 |||||Integración con el BackEnd siguiendo el patrón MVVM|
