@@ -1,11 +1,11 @@
 **Conformación equipo**
 
-| **Apellidos** | **Nombres** | **email uniandes** |
-| --- | --- | --- | 
-| Quintero Castillo | Fabian Mauricio | f.quinteroc@uniandes.edu.co |
-| Lopez Melendez | Wilder | w.lopezm@uniandes.edu.co |
-| Coral Lozada | Danna | d.corall@uniandes.edu.co |
-| Flores Arango | Raymundo Martín | r.floresa@uniandes.edu.co |
+|**Código**| **Apellidos** | **Nombres** | **email uniandes** |
+|---| --- | --- | --- | 
+|202410010|Quintero Castillo | Fabian Mauricio | f.quinteroc@uniandes.edu.co |
+|202413932| Lopez Melendez | Wilder | w.lopezm@uniandes.edu.co |
+|202410004| Coral Lozada | Danna | d.corall@uniandes.edu.co |
+| |Flores Arango | Raymundo Martín | r.floresa@uniandes.edu.co |
 
 ***
 
