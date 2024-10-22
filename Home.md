@@ -5,7 +5,7 @@
 |202410010|Quintero Castillo | Fabian Mauricio | f.quinteroc@uniandes.edu.co |
 |202413932| Lopez Melendez | Wilder | w.lopezm@uniandes.edu.co |
 |202410004| Coral Lozada | Danna | d.corall@uniandes.edu.co |
-| |Flores Arango | Raymundo Martín | r.floresa@uniandes.edu.co |
+|202412824|Flores Arango | Raymundo Martín | r.floresa@uniandes.edu.co |
 
 ***
 
