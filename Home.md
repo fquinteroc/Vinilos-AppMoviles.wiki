@@ -18,7 +18,7 @@
 |---|---|---|---|
 |09/10/2024|17:30|Realizado|[Ver video](https://uniandes-my.sharepoint.com/personal/f_quinteroc_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Ff%5Fquinteroc%5Funiandes%5Fedu%5Fco%2FDocuments%2FMISO%2FSemestre%202%2FGrupo%20de%20Trabajo%2FAplicaciones%20M%C3%B3viles%2FGrabaci%C3%B3n%20de%20Reuniones%20de%20Equipo%2F20241009%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Efea290b5%2D6ab4%2D410e%2Db7e2%2D51683d2b23ee)|
 |14/10/2024|19:00|Realizado|[Ver video](https://uniandes-my.sharepoint.com/:v:/g/personal/f_quinteroc_uniandes_edu_co/EfVChK_rWlFIkx85mB794r0BKY0sVy0Q38_yo3st84GPaQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7RJsVh)|
-|21/10/2024|19:00|Programado||
+|21/10/2024|19:00|Realizado|[Ver video](https://uniandes-my.sharepoint.com/:v:/g/personal/f_quinteroc_uniandes_edu_co/EcbMqyo9P89EnJw902qfleIBXJC-TQ8M23AJ9hHq2Jo9-A?e=JrvE8N&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)|
 |28/10/2024|19:00|Programado||
 |04/11/2024|19:00|Programado||
 |11/11/2024|19:00|Programado||
