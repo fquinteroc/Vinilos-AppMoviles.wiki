@@ -1,10 +1,11 @@
 # Inception
 
-## Enlace a los Wireframes
+## Enlace a los Wireframes y prototipo
 
-| Wireframe | Descripción                    |
+| Tipo | Descripción                    |
 |---------------------|--------------------------------|
-| 🔗 [Enlace MarvelApp](https://marvelapp.com/prototype/cbfd0h5) | Prototipo interactivo de la aplicación móvil. |
+|Prototipo | 🔗 [Enlace Prototipo](https://marvelapp.com/prototype/cbfd0h5) | Prototipo interactivo de la aplicación móvil. |
+|Wireframes| 🔗 [Enlace Wireframes](https://marvelapp.com/project/7155425) |Wireframes de la aplicación móvil| 
 
 
 ## Backlog del producto
