@@ -16,6 +16,7 @@ Definición de escenarios:
 * Sprint 3 (HU06, HU07 y HU08): Validación de funcionalidades relacionadas con la creación de álbumes, consulta detallada de coleccionistas y asociación de tracks con un álbum.
 
 Escenarios de errores y validaciones: Asegurar que la aplicación muestra mensajes de error claros en caso de que la API devuelva datos incompletos o falle.
+
 Pruebas de UX/UI: Dado que es una aplicación móvil, realizar pruebas para asegurar que los elementos de la interfaz sean accesibles y adaptativos para distintas resoluciones y tamaños de pantalla.
 
 
