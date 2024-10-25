@@ -1,6 +1,6 @@
+**[Estrategia de pruebas](Estrategia-de-pruebas)**
 
-
-
+***
 
 **Backlog del producto Sprin01**
 |HU|Estimación PHU|Sprint|Diseño UX/UI|Tareas|
@@ -15,3 +15,5 @@
 |||||Integración con BackEnd con viewModel|
 |||||Pruebas Unitarias|
 |||||Pruebas de navegación|
+
+***
