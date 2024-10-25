@@ -18,6 +18,13 @@ Definición de escenarios:
 Escenarios de errores y validaciones: Asegurar que la aplicación muestra mensajes de error claros en caso de que la API devuelva datos incompletos o falle.
 Pruebas de UX/UI: Dado que es una aplicación móvil, realizar pruebas para asegurar que los elementos de la interfaz sean accesibles y adaptativos para distintas resoluciones y tamaños de pantalla.
 
+
+## 2.1 Escenarios de de Pruebas E2E Manuales
+
+| HU  | Descripción |
+|----| --------|
+|  |  |
+ 
 ## 3. Pruebas Basadas en API
 
 Pruebas para cada HU:
