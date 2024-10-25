@@ -1,4 +1,8 @@
-**[Estrategia de pruebas](Estrategia-de-pruebas)**
+**[Estrategia de pruebas](Estrategia-de-pruebas-SPRINT1)**
+
+***
+
+**[Diseño Arquitectónico](Diseño-Arquitectónico-SPRINT1)**
 
 ***
 
