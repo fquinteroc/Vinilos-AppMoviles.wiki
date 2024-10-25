@@ -19,11 +19,12 @@ Escenarios de errores y validaciones: Asegurar que la aplicación muestra mensaj
 Pruebas de UX/UI: Dado que es una aplicación móvil, realizar pruebas para asegurar que los elementos de la interfaz sean accesibles y adaptativos para distintas resoluciones y tamaños de pantalla.
 
 
-## 2.1 Escenarios de de Pruebas E2E Manuales
+## 2.1 Escenarios de Pruebas E2E Manuales
 
 | HU  | Descripción |
 |----| --------|
-|  |  |
+| HU001 | [Consultar catálogo de álbumes](Escenario-1-HU001)  |
+| HU002 | [Consultar la información detallada de un álbum](Escenari-1-HU002) |
  
 ## 3. Pruebas Basadas en API
 
