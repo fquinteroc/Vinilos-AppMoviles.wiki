@@ -1,4 +1,4 @@
-**[Estrategia de pruebas](Estrategia-de-pruebas-SPRINT1)**
+**Estrategia de pruebas [Link](https://uniandes-my.sharepoint.com/:x:/r/personal/f_quinteroc_uniandes_edu_co/Documents/MISO/Semestre%202/Grupo%20de%20Trabajo/Aplicaciones%20M%C3%B3viles/Sprint%201/Escenarios%20de%20pruebas%20E2E.xlsx?d=w03e5a154692a4ebeb8c1e0a5d971d5cc&csf=1&web=1&e=lYhh7n)**
 
 ***
 
