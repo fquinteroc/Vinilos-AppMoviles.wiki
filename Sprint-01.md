@@ -1,8 +1,4 @@
-**Estrategia de pruebas [Link](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EWuRAfLStWpHjUy4l3ISsqABVOzUL3VQoZ_IQZpvESQxGQ?e=XFz31T)**
-
-***
-
-**[Diseño Arquitectónico](Diseño-Arquitectónico-SPRINT1)**
+**Estrategia de pruebas y Diseño Arquitectónico [Link](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EWuRAfLStWpHjUy4l3ISsqABVOzUL3VQoZ_IQZpvESQxGQ?e=XFz31T)**
 
 ***
 
