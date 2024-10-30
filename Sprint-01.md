@@ -6,10 +6,13 @@
 |HU|Estimación PHU|Sprint|Diseño UX/UI|Tareas|
 |---|---|---|--|---|
 |01-Consultar catálogo de albúmes|3|1|[Prototipo](PrototipoHU01)|Diseñar el prototipo|
-|||||Crear el listado|
-|||||Crear el modelo de BD|
-|||||Integración con el BackEnd siguiendo el patrón MVVM|
-|||||Pruebas Unitarias|
+|||||1. Configurar el endpoint en NetworkServiceAdapter|
+|||||2. Crear un AlbumesFragment|
+|||||3. diseñar el layout para el listado albúm.xml|
+|||||4. Incluir la navegación en nav_graph.xml|
+|||||5. Crear el AlbumListViewModel|
+|||||6. Pruebas Unitarias|
+|||||7. Pruebas de navegación|
 |02-Consultar la información detallada de un albúm|5|1|[Prototipo](PrototipoHU02)|Diseñar el prototipo|
 |||||1. Configurar el endpoint en NetworkServiceAdapter|
 |||||2. Crear un AlbumDetalleFragment|
