@@ -15,10 +15,10 @@
 |||||7. Pruebas e2e|
 |02-Consultar la información detallada de un albúm|5|1|[Prototipo](PrototipoHU02)|Diseñar el prototipo|
 |||||1. Configurar el endpoint en NetworkServiceAdapter|
-|||||2. Crear un AlbumDetalleFragment|
-|||||3. diseñar el layout para el detalle album_detalle.xml|
-|||||4. Incluir la navegación en nav_graph.xml|
-|||||5. Crear el AlbumDetailViewModel|
+|||||2. Crear el AlbumDetailViewModel|
+|||||3. Crear un AlbumDetailFragment|
+|||||4. diseñar el layout album_detail_fragment.xml|
+|||||5. Incluir la navegación en nav_graph.xml|
 |||||6. Pruebas Unitarias|
 |||||7. Pruebas e2e|
 
