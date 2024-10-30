@@ -11,8 +11,11 @@
 |||||Integración con el BackEnd siguiendo el patrón MVVM|
 |||||Pruebas Unitarias|
 |02-Consultar la información detallada de un albúm|5|1|[Prototipo](PrototipoHU02)|Diseñar el prototipo|
-|||||Diseñar la GUI vista detalle|
-|||||Integración con BackEnd con viewModel|
+|||||1. Configurar el endpoint en NetworkServiceAdapter|
+|||||2. Crear un AlbumDetalleFragment|
+|||||3. diseñar el layout para el detalle album_detalle.xml|
+|||||4. Incluir la navegación en nav_graph.xml|
+|||||5. Crear el AlbumDetailViewModel|
 |||||Pruebas Unitarias|
 |||||Pruebas de navegación|
 
