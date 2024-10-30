@@ -16,7 +16,7 @@
 |||||3. diseñar el layout para el detalle album_detalle.xml|
 |||||4. Incluir la navegación en nav_graph.xml|
 |||||5. Crear el AlbumDetailViewModel|
-|||||Pruebas Unitarias|
-|||||Pruebas de navegación|
+|||||6. Pruebas Unitarias|
+|||||7. Pruebas de navegación|
 
 ***
