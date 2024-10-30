@@ -14,8 +14,8 @@
 |||||Integración con Backend|
 |||||Pruebas Unitarias|
 |||||Pruebas funcionales y de interfaz|
-|[05-Consultar listado de coleccionistas](HU005-Consultar-listado-de-coleccionistas)|3|2|[Prototipo](PrototipoHU05)|Diseñar el prototipo|
-|||||Crear el listado|
-|||||Crear el modelo de BD|
-|||||Integración con el BackEnd siguiendo el patrón MVVM|
-|||||Pruebas Unitarias|
+|[05-Consultar listado de coleccionistas](HU005-Consultar-listado-de-coleccionistas)|3|2|[Prototipo](PrototipoHU05)|Configurar el endpoint den NetworkServeAdapter|
+|||||Crear un ColeccionistaListaFragment|
+|||||Diseñar el layout para el listado coleccionista_lista.xml|
+|||||Incluir la navegación en nav_graph.xml|
+|||||Crear el ColeccionistaListViewModel|
