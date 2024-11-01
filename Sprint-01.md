@@ -1,8 +1,12 @@
-**Estrategia de pruebas y Diseño Arquitectónico [Link](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EWuRAfLStWpHjUy4l3ISsqABVOzUL3VQoZ_IQZpvESQxGQ?e=XFz31T)**
+**Entregables**
+|Entregable|Link|
+|---|---|
+|**1. Diseño arquitectónico**|Repositorio|
+|**2. Estrategia de pruebas**|[Link](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EWuRAfLStWpHjUy4l3ISsqABVOzUL3VQoZ_IQZpvESQxGQ?e=XFz31T)|
 
 ***
 
-**Backlog del producto Sprin01**
+**3. Backlog del producto Sprin01**
 |HU|Estimación PHU|Sprint|Diseño UX/UI|Tareas|
 |---|---|---|--|---|
 |01-Consultar catálogo de albúmes|3|1|[Prototipo](PrototipoHU01)|Diseñar el prototipo|
