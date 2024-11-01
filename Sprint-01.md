@@ -1,7 +1,7 @@
 **Entregables**
-|Entregable|Link|
+|Entregable|Repositorio|
 |---|---|
-|**1. Diseño arquitectónico**|Repositorio|
+|**1. Diseño Arquitectónico**|Link|
 |**2. Estrategia de pruebas**|[Link](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EWuRAfLStWpHjUy4l3ISsqABVOzUL3VQoZ_IQZpvESQxGQ?e=XFz31T)|
 
 ***
