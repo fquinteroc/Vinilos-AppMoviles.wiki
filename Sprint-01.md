@@ -8,7 +8,7 @@
 
 ***
 
-**3. Backlog del producto Sprin01**
+**Backlog del producto Sprin01**
 |HU|Estimación PHU|Sprint|Diseño UX/UI|Tareas|
 |---|---|---|--|---|
 |01-Consultar catálogo de albúmes|3|1|[Prototipo](PrototipoHU01)|Diseñar el prototipo|
