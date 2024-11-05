@@ -20,7 +20,7 @@
 |14/10/2024|19:00|Realizado|[Ver video](https://uniandes-my.sharepoint.com/:v:/g/personal/f_quinteroc_uniandes_edu_co/EfVChK_rWlFIkx85mB794r0BKY0sVy0Q38_yo3st84GPaQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7RJsVh)|
 |21/10/2024|19:00|Realizado|[Ver video](https://uniandes-my.sharepoint.com/:v:/g/personal/f_quinteroc_uniandes_edu_co/EcbMqyo9P89EnJw902qfleIBXJC-TQ8M23AJ9hHq2Jo9-A?e=JrvE8N&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)|
 |28/10/2024|19:00|Realizado|[Ver video](https://uniandes-my.sharepoint.com/:v:/g/personal/f_quinteroc_uniandes_edu_co/EcTyEsk_0UlDodPwyH4PMYABm5mpdzFSJsmaHC1DlBW8XA?e=Y2e2SZ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)|
-|04/11/2024|19:00|Programado||
+|04/11/2024|19:00|Realizado|[Ver video](https://uniandes-my.sharepoint.com/:v:/g/personal/f_quinteroc_uniandes_edu_co/EfCmWa7UiKZLhA4GHkdV0x4B7l2aNqb4ynvn--KeCAg2Fw?e=peiSrj&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)|
 |11/11/2024|19:00|Programado||
 |18/11/2024|19:00|Programado||
 |25/11/2024|19:00|Programado||
