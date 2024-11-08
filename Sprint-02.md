@@ -1,7 +1,7 @@
 **Entregables**
 |Entregable|Enlace |
 |---|---|
-|**1. Diseño Arquitectónico 🔍**|[Ver Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/Eaqaxopc60lEsXKZ6dVEJskBbf45LhFZnezD57YdaTjLew?e=FAYmzT)|
+|**1. Diseño Arquitectónico 🔍**|[Ver Documento](ArquitecturaSprint2)|
 |**2. Estrategia de pruebas 🧪**|[Ver Estrategia](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EWuRAfLStWpHjUy4l3ISsqABVOzUL3VQoZ_IQZpvESQxGQ?e=XFz31T)|
 |**3. APK 📱**|[Descargar APK](https://uniandes-my.sharepoint.com/:u:/g/personal/f_quinteroc_uniandes_edu_co/EXH1SgezBzpFvNPsLBPZyNoBCnVzI38Dy6SxXDyKWykJiQ?e=RqSOpL)|
 |**4. Pruebas Manuales 📝**|[Ver Pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/f_quinteroc_uniandes_edu_co/EY47sG5fJUlCmk3btprP08MBA9rubyMfPehc4Sqvzby6dA?e=T4bnGd)|
