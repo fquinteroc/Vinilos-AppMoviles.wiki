@@ -1,4 +1,4 @@
-# Diseño Arquitectónico del Proyecto
+# Diseño Arquitectónico
 
 ## 1. Diagramas Arquitectónicos
 
