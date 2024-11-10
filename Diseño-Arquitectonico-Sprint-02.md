@@ -8,9 +8,8 @@
 
 ### 1.2 Diagrama de Componentes
 
-![Diagrama de Componentes](ruta/al/diagrama_de_componentes.png)
+![DiagramaComponentes](https://github.com/user-attachments/assets/9e15eeea-5644-457a-ad51-8daec2eacbf3)
 
-*Descripción*: Describir los componentes principales del sistema y cómo se relacionan entre sí.
 
 ### 1.3 Diagrama de Paquetes
 
