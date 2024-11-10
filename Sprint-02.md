@@ -1,21 +1,7 @@
-**Sprint Backlog del producto**
-|HU|Estimación PHU|Sprint|Diseño UX/UI|Tareas|
-|---|---|---|--|---|
-|[03-Consultar el listado de artistas](HU003-ConsultarListadoArtistas)|3|2|[Prototipo](PrototipoHU03)|Diseñar el prototipo|
-|||||Crear el listado|
-|||||Crear Modelo de datos|
-|||||Diseñar e implementar la interfaz|
-|||||Integración con Backend|
-|||||Pruebas Unitarias|
-|||||Pruebas funcionales y de interfaz|
-|[04-Consultar la información detallada de un artista](HU004-ConsultarDetalleArtista)|5|2|[Prototipo](PrototipoHU04)|Diseñar prototipo|
-|||||Definir el modelo de datos|
-|||||Diseñar e implementar la interfaz|
-|||||Integración con Backend|
-|||||Pruebas Unitarias|
-|||||Pruebas funcionales y de interfaz|
-|[05-Consultar listado de coleccionistas](HU005-Consultar-listado-de-coleccionistas)|3|2|[Prototipo](PrototipoHU05)|Configurar el endpoint de NetworkServeAdapter|
-|||||Crear un ColeccionistaListaFragment|
-|||||Diseñar el layout para el listado coleccionista_lista.xml|
-|||||Incluir la navegación en nav_graph.xml|
-|||||Crear el ColeccionistaListViewModel|
+**📋 Sprint Backlog del Producto**
+
+| HU | Estimación (PHU) | Sprint | Diseño UX/UI | Tareas | Estado |
+|----|------------------|--------|--------------|--------|--------|
+| [03 - Consultar el listado de artistas](HU003-ConsultarListadoArtistas) | 3 | 2 | [Prototipo](PrototipoHU03) | 1. Crear el fragmento para artistas<br>2. Crear el adaptador para artistas<br>3. Crear el repositorio<br>4. Crear ViewModel<br>5. Crear Fragmento para mostrar Artistas<br>6. Modificar NetworkServiceAdapter<br>7. Modificar nav_graph.xml<br>8. Agregar navegación en el menú <br>9. Manejar Navegación en MainActivity<br>10. Crear Modelo Artistas<br>11. Pruebas E2E<br>12. Pruebas funcionales y de interfaz | En progreso |
+| [04 - Consultar la información detallada de un artista](HU004-ConsultarDetalleArtista) | 5 | 2 | [Prototipo](PrototipoHU04) | 1. Crear fragmento para detalle de artista<br>2. Crear modelo de artista<br>3. Crear repositorio para detalle de artista<br>4. Crear ViewModel para detalle de artista<br>5. Crear fragmento para mostrar detalle de artista<br>6. Modificar NetworkServiceAdapter<br>7. Actualizar nav_graph.xml<br>8. Modificar ArtistasAdapter<br>9. Pruebas E2E<br>10. Pruebas funcionales y de interfaz | En Progreso |
+| [05 - Consultar listado de coleccionistas](HU005-Consultar-listado-de-coleccionistas) | 3 | 2 | [Prototipo](PrototipoHU05) | 1. Crear modelo de coleccionistas<br>2. Crear diseño para item de coleccionistas<br>3. Crear adapatador para el listado de coleccionistas<br>4. Crear el repositorio<br>5. Crear ViewModel<br> 5. Crear el fragmento <br> 6. Crear el diseño para el fragmento <br> 7. Modificar NetworkServiceAdapter<br>8. Actualizar nav_graph.xml<br>9. Modificar menú de navegación<br>10. Pruebas E2E<br>11. Pruebas funciopnales y de interfaz | Completado |
