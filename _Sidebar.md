@@ -8,7 +8,6 @@
 * [Sprint 01](Sprint-01)
 --------------
 ### Sprint 02
-- [APK](APK-Release-02)
 - [📅 Sprint Backlog](Sprint-02)
 - [🛠️ Diseño Arquitectónico](Diseño-Arquitectonico-Sprint-02)
 - [🔍 Estrategia de Pruebas](Estrategia-de-Pruebas-Sprint-02)
