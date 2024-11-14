@@ -7,7 +7,8 @@ Para más detalles sobre las micro-optimizaciones realizadas, puedes acceder al 
 | **Descripción**            | **Enlace**                                                                                     |
 |----------------------------|-----------------------------------------------------------------------------------------------|
 | 📄 **Ver Documento en Línea**  | [Ver en Línea](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/ETo_ixeKu1FMraYtPBKVAUYB4-Q9GajtyYZMCV0RhZnnHQ?e=S9nqB9)          |
-| 📥 **Descargar Documento en PDF** | [Descargar PDF](https://github.com/user-attachments/files/17690406/Detalle.Micro-Optimizaciones.1.pdf)                          |
+| 📥 **Descargar Documento en PDF** | [Descargar PDF](https://github.com/user-attachments/files/17744306/Detalle.Micro-Optimizaciones.pdf)                         |
+
 
 ---
 ## 2. Resumen de Micro-Optimizaciones Realizadas
