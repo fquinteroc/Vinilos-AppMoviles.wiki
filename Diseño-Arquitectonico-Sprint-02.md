@@ -13,7 +13,9 @@
 
 ### 1.3 Diagrama de Paquetes
 
-![DiagramaPaquetes-Sprint2](https://github.com/user-attachments/assets/73df55f2-f66f-48e8-8914-790ab448955f)
+<!-- ![DiagramaPaquetes-Sprint2](https://github.com/user-attachments/assets/73df55f2-f66f-48e8-8914-790ab448955f) -->
+![DiagramaPaquetes](https://github.com/user-attachments/assets/45dec9d4-36a6-4bd3-93dc-98829975d8c1)
+
 
 
 ### 1.4 Diagrama de Clases
