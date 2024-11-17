@@ -2,8 +2,8 @@
 
 | Formato | Enlace |
 |---------|--------|
-| 📥 Documento PDF | [Estrategia de Pruebas - Sprint 2 PDF](https://github.com/user-attachments/files/17788566/Estrategia.de.Pruebas.-.Sprint.2.1.pdf) |
-| Documento Word | [Estrategia de Pruebas - Word](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EZcsP_WXRHxDh5mCCcrNKisBqOqbG9AgHxPZA5wy_i2ggA?e=J7Kb3M) |
+| 📥 Documento PDF | [Descargar PDF](https://github.com/user-attachments/files/17788566/Estrategia.de.Pruebas.-.Sprint.2.1.pdf) |
+| Documento Word | [Ver en Línea](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EZcsP_WXRHxDh5mCCcrNKisBqOqbG9AgHxPZA5wy_i2ggA?e=J7Kb3M) |
 
 **Nota**: 
 - El enlace al documento Word permite visualizar el archivo directamente en el navegador. El enlace al PDF es el mismo documento, pero en formato descargable. 
@@ -14,5 +14,5 @@
 
 | Formato | Enlace |
 |---------|--------|
-| 📥 Documento PDF | [Resultados de la estrategia de Prueba - Sprint 2 PDF](https://github.com/user-attachments/files/17792284/Resultados.de.la.estrategia.de.Prueba.-.Sprint.2.1.pdf) |
-| Documento Word | [Resultados de la estrategia de Prueba - Sprint 2](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EaiECBKZOXdGhv0ZXRh51UkBU7H-b5rR4blUW43cBq0Xig?e=oYddAS) |
+| 📥 Documento PDF | [Descargar PDF](https://github.com/user-attachments/files/17792284/Resultados.de.la.estrategia.de.Prueba.-.Sprint.2.1.pdf) |
+| Documento Word | [Ver en Línea](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EaiECBKZOXdGhv0ZXRh51UkBU7H-b5rR4blUW43cBq0Xig?e=oYddAS) |
