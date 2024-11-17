@@ -16,3 +16,5 @@
 |---------|--------|
 | 📥 Documento PDF | [Descargar PDF](https://github.com/user-attachments/files/17792284/Resultados.de.la.estrategia.de.Prueba.-.Sprint.2.1.pdf) |
 | Documento Word | [Ver en Línea](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EaiECBKZOXdGhv0ZXRh51UkBU7H-b5rR4blUW43cBq0Xig?e=oYddAS) |
+
+**Nota**: El reporte de perfilamiento se puede encontrar en: [📝 Reporte de Perfilamiento](Reporte-Perfilamiento-Sprint-02)
