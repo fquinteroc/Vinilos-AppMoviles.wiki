@@ -5,7 +5,7 @@
 |**2. Estrategia de pruebas 🧪**|[Ver Estrategia](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EWuRAfLStWpHjUy4l3ISsqABVOzUL3VQoZ_IQZpvESQxGQ?e=XFz31T)|
 |**3. APK 📱**|[Descargar APK](https://uniandes-my.sharepoint.com/:u:/g/personal/f_quinteroc_uniandes_edu_co/EXH1SgezBzpFvNPsLBPZyNoBCnVzI38Dy6SxXDyKWykJiQ?e=RqSOpL)|
 |**4. Pruebas Manuales 📝**|[Ver Pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/f_quinteroc_uniandes_edu_co/EY47sG5fJUlCmk3btprP08MBA9rubyMfPehc4Sqvzby6dA?e=T4bnGd)|
-|**5. Resultados de las pruebas 📝**|[Ver docuemnto](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EaiECBKZOXdGhv0ZXRh51UkBU7H-b5rR4blUW43cBq0Xig?e=8VCGCc)|
+|**5. Resultados de las pruebas 📝**|[Ver docuemnto](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/ER_qNvirDuxCgKSZfJDZ0ikBeGkxYChA033jPmvSmgJVHA?e=dbBmQn)|
 ***
 
 **Backlog del producto Sprin01**
