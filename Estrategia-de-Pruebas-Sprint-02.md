@@ -9,3 +9,10 @@
 - El enlace al documento Word permite visualizar el archivo directamente en el navegador. El enlace al PDF es el mismo documento, pero en formato descargable. 
 - La sección 3 de la estrategia de pruebas incluye la descripción del análisis de desempeño.
 
+
+# Resultado Estrategia de Pruebas
+
+| Formato | Enlace |
+|---------|--------|
+| 📥 Documento PDF | [Resultados de la estrategia de Prueba - Sprint 2 PDF](https://github.com/user-attachments/files/17792284/Resultados.de.la.estrategia.de.Prueba.-.Sprint.2.1.pdf) |
+| Documento Word | [Resultados de la estrategia de Prueba - Sprint 2](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EaiECBKZOXdGhv0ZXRh51UkBU7H-b5rR4blUW43cBq0Xig?e=oYddAS) |
