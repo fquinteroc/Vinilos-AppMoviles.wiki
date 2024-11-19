@@ -1,15 +1,7 @@
-**Sprint Backlog del producto**
-|HU|Estimación PHU|Sprint|Diseño UX/UI|Tareas|
-|---|---|---|--|---|
-|[06-Consultar la información detallada de coleccionistas](HU006-Consultar-la-información-detallada-de-coleccionistas)|5|3|[Prototipo](PrototipoHU06)|Configurar el endpoint den NetworkServeAdapter|
-|||||Crear un ColeccionistaDetalleFragment|
-|||||Diseñar el layout para el detalle coleccionista_detalle.xml|
-|||||Incluir la navegación en nav_graph.xml|
-|||||Crear el ColeccionistaDetailViewModel|
-|07-Crear un álbum|8|3|[Prototipo](PrototipoHU07)|Tarea 1|
-|||||Tarea 2|
-|||||Tarea 3|
-|08-Asociar tracks con un álbum|5|3|[Prototipo](PrototipoHU08)|Tarea 1|
-|||||Tarea 2|
-|||||Tarea 3|
+**📋 Sprint Backlog del Producto**
 
+| **HU** | **Estimación (PHU)** | **Sprint** | **Diseño UX/UI** | **Tareas** | **Estado** |
+|--------|----------------------|------------|------------------|------------|------------|
+| [06-Consultar la información detallada de coleccionistas](HU006-Consultar-la-información-detallada-de-coleccionistas) | 5 | 3 | [Prototipo](PrototipoHU06) | 1. Crear fragmento para detalle de coleccionista<br>2. Crear modelo de coleccionista<br>3. Crear repositorio para detalle de coleccionista<br>4. Crear ViewModel para detalle de coleccionista<br>5. Crear diseño para detalle de coleccionista<br>6. Modificar NetworkServiceAdapter<br>7. Actualizar nav_graph.xml<br>8. Modificar adaptador de coleccionistas<br>9. Pruebas E2E<br>10. Pruebas funcionales y de interfaz | **En desarrollo** |
+| [07 - Crear álbum](HU007-CrearAlbum) | 8 | 3 | [Prototipo](PrototipoHU07) | 1. Crear diseño para formulario de creación de álbum<br>2. Crear modelo para álbum<br>3. Crear repositorio para creación de álbum<br>4. Crear ViewModel para creación de álbum<br>5. Crear fragmento para formulario de creación<br>6. Modificar NetworkServiceAdapter<br>7. Actualizar nav_graph.xml<br>8. Validar datos ingresados por el usuario<br>9. Manejar respuesta de éxito/error<br>10. Pruebas E2E<br>11. Pruebas funcionales y de interfaz | **En desarrollo** |
+| [08 - Asociar tracks con un álbum](HU008-AsociarTracksAAlbum) | 8 | 3 | [Prototipo](PrototipoHU08) | 1. Crear diseño para selección de tracks<br>2. Crear modelo para tracks<br>3. Crear repositorio para asociar tracks<br>4. Crear ViewModel para asociación de tracks<br>5. Crear fragmento para selección de tracks<br>6. Modificar NetworkServiceAdapter<br>7. Actualizar nav_graph.xml<br>8. Validar datos seleccionados por el usuario<br>9. Manejar respuesta de éxito/error<br>10. Pruebas E2E<br>11. Pruebas funcionales y de interfaz | **En desarrollo** |
