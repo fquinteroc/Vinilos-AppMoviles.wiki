@@ -17,7 +17,6 @@
 - [📝 Reporte de Perfilamiento](Reporte-Perfilamiento-Sprint-02)
 --------------
 #### Sprint 03
-* [Sprint 03](Sprint-03)
 - [📅 Sprint Backlog](Sprint-03)
 - [📲 APK](APK-Sprint-03)
 - [🛠️ Diseño Arquitectónico](Diseño-Arquitectonico-Sprint-03)
