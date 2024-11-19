@@ -7,7 +7,6 @@
 
 **Nota**: 
 - El enlace al documento Word permite visualizar el archivo directamente en el navegador. El enlace al PDF es el mismo documento, pero en formato descargable. 
-- La sección 3 de la estrategia de pruebas incluye la descripción del análisis de desempeño.
 
 
 # Resultado Estrategia de Pruebas
