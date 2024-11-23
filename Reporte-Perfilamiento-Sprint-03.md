@@ -1,0 +1,9 @@
+# Reporte de Perfilamiento - (PENDIENTE)
+
+| Formato | Enlace |
+|---------|--------|
+| 📥 Documento PDF | [Falta]() |
+
+**Nota**: El enlace al documento Word permite visualizar el archivo directamente en el navegador. El enlace al PDF es el mismo documento, pero en formato descargable. 
+
+
