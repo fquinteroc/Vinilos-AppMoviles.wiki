@@ -7,13 +7,3 @@
 
 **Nota**: 
 - El enlace al documento Word permite visualizar el archivo directamente en el navegador. El enlace al PDF es el mismo documento, pero en formato descargable. 
-
-
-# Resultado Estrategia de Pruebas
-
-| Formato | Enlace |
-|---------|--------|
-| 📥 Documento PDF | [Falta]() |
-| Documento Word | [Falta]() |
-
-**Nota**: El reporte de perfilamiento se puede encontrar en: [📝 Reporte de Perfilamiento](Reporte-Perfilamiento-Sprint-03)
