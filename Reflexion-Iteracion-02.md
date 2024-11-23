@@ -1,6 +1,6 @@
 # Reflexión de la Iteración 2
 
-## 1. Enlaces a Recursos
+## 1. Retrospectiva
 
 
 | **Recurso**                          | **Enlace**                                                                                     |
