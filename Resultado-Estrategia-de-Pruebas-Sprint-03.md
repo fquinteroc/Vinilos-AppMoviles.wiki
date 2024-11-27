@@ -5,4 +5,10 @@
 | 📥 Documento PDF | [Falta]() |
 | Documento Word | [Falta]() |
 
-**Nota**: El reporte de perfilamiento se puede encontrar en: [📝 Reporte de Perfilamiento](Reporte-Perfilamiento-Sprint-03)
+--
+# Resultados Individuales Pruebas Realizadas
+| Pruebas | Enlace |
+|---------|--------|
+| Pruebas Manuales | [Ver en Línea](https://uniandes-my.sharepoint.com/:x:/g/personal/f_quinteroc_uniandes_edu_co/ERnR3OIrQ_RMpAwTVxZj2C4BDLib-MS3ih3mXcrP5Uw52Q?e=4bK3VH) |
+| Reporte Pruebas de Exploración | [Falta]() |
+| Reporte de Perilamiento |  [📝 Reporte de Perfilamiento](Reporte-Perfilamiento-Sprint-03) |
