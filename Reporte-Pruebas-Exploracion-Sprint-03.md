@@ -67,3 +67,6 @@ Se identificaron dos áreas principales de mejora en la accesibilidad:
 Se puede concluir que el rendimiento general de la aplicación fue eficiente, con un uso controlado de recursos:
 - **Uso de CPU**: Se mantuvo en un máximo de **13%**, lo que indica un procesamiento óptimo incluso durante picos de carga.
 - **Uso de memoria**: Aunque el promedio fue aceptable, se detectó un pico de **410 KiB** durante la carga de pantallas con alto contenido gráfico. Esto sugiere la posibilidad de optimizar el manejo de recursos, como imágenes o datos cargados dinámicamente.
+
+---
+[📊 Resultado Estrategia de Pruebas](Resultado-Estrategia-de-Pruebas-Sprint-03)
