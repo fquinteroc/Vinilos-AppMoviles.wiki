@@ -5,7 +5,6 @@
 | 📥 Documento PDF | [Falta]() |
 | Documento Word | [Falta]() |
 
---
 # Resultados Individuales Pruebas Realizadas
 | Pruebas | Enlace |
 |---------|--------|
