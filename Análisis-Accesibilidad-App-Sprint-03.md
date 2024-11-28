@@ -3,7 +3,11 @@
 
 ## Problemas Detectados y Soluciones Implementadas
 
-### 1. **Contraste insuficiente en los títulos de la barra de navegación inferior:**
+### 1. **Mejoras en la accesibilidad de las imágenes**: La propiedad contentDescription permite que herramientas como lectores de pantalla proporcionen información útil sobre la imagen, lo cual es esencial para usuarios con discapacidades visuales.
+
+---
+
+### 2. **Contraste insuficiente en los títulos de la barra de navegación inferior:**
 - **Problema:** Los títulos de las opciones (`Álbumes`, `Artistas`, `Coleccionistas` y `Cerrar sesión`) no tenían un contraste adecuado en ciertos estados.
 - **Solución Implementada:**
   - Se creó un selector de íconos (`bottom_nav_icon_selector.xml`) para que el ícono cambie de color al seleccionarlo (de blanco a negro).
@@ -11,7 +15,7 @@
 
 ---
 
-### 2. **Tamaño insuficiente del botón de agregar canción**
+### 3. **Tamaño insuficiente del botón de agregar canción**
 - **Problema:** El botón Agregar Canción (+) no cumplía con el tamaño mínimo recomendado de 48dp x 48dp para áreas táctiles.
 - **Solución Implementada:**
   - Se incrementaron las dimensiones del botón a `48dp x 48dp`.
@@ -19,14 +23,14 @@
 
 ---
 
-### 3. **Contraste en los títulos de las páginas de detalle**
+### 4. **Contraste en los títulos de las páginas de detalle**
 - **Problema:** Los títulos de las páginas de detalle (`Artista`, `Álbum` y `Coleccionista`) no cumplían con los estándares de contraste.
 - **Solución Implementada:**
   - Se ajustaron los colores de los títulos mejorando la legibilidad.
 
 ---
 
-### 4. **Adaptabilidad del texto y mejoras de diseño**
+### 5. **Adaptabilidad del texto y mejoras de diseño**
 - **Problema:** Algunos textos en pantalla del `login` no se adaptaban correctamente a dispositivos con configuraciones personalizadas o tamaños de pantalla diferentes.
 - **Solución Implementada:**
   - En los `TextView`, se cambió el ancho de `wrap_content` a `match_parent` para que el texto se ajuste al ancho disponible.
