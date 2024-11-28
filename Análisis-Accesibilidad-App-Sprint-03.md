@@ -1,4 +1,4 @@
-# Informe de Accesibilidad: Análisis y Soluciones Implementadas
+# Informe de Accesibilidad 
 
 Este reporte contiene el análisis de accesibilidad realizado utilizando la herramienta de pruebas de accesibilidad de Android.
 ---
