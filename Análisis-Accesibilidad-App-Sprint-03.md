@@ -34,7 +34,7 @@
 
 ---
 
-## Comparación Análisis: Antes y Después
+## Comparación Análisis AccessibilityScanner: Antes y Después
 
 | Antes                                                                 | Después                                                               |
 |----------------------------------------------------------------------|----------------------------------------------------------------------|
