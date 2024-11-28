@@ -9,7 +9,10 @@
 ### 1.2 Diagrama de Componentes
 
 <!-- ![DiagramaComponentes](https://github.com/user-attachments/assets/9e15eeea-5644-457a-ad51-8daec2eacbf3) -->
-![image](https://github.com/user-attachments/assets/e5ba9b7c-734a-42e1-928e-fb6651abfe48)
+<!-- ![image](https://github.com/user-attachments/assets/e5ba9b7c-734a-42e1-928e-fb6651abfe48) -->
+![image](https://github.com/user-attachments/assets/5c480052-91ff-467c-a3e0-d93a733a7c59)
+
+
 
 
 
