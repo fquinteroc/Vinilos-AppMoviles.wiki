@@ -7,7 +7,8 @@
 |--------------------------------------|-----------------------------------------------------------------------------------------------|
 | **Enlace a Miro**                 | [Ver Tablero de Miro](https://miro.com/welcomeonboard/RzFJSGt3dWsrQzhyais2TXdEMGZITDcyakZPQk10Zy9MU2dkckliR1V6aE52NG1sTVdDTUJkL3UvYnBORVhpMGVaNEZCdjdyVDgyaFFpekVQQzBtVnAxeHcySzRDbXFXdFoxZjYvSVBZQjd4TE9OSTBrelJPbkNaMTkzS21CWnQhZQ==?share_link_id=315392983243)                                              |
 | **Presentación de Resultados**    | [Ver Presentación](https://uniandes-my.sharepoint.com/:p:/g/personal/f_quinteroc_uniandes_edu_co/Ecn9bkpRXNBAuP593vjfJNsBDmRXn1JHt17FddIM9gLu5A?e=3bwJkA)                                         |
-| **Descargar PDF de Presentación de Resultados**   |    [Descargar en PDF](https://github.com/user-attachments/files/17810124/RetrospectivaSprint2.pdf)                                    |
+| **Descargar PDF de Presentación de Resultados**   |    [Descargar PDF](https://github.com/user-attachments/files/17942684/RetrospectivaSprint2.pdf)                                    |
+
 
 
 
