@@ -1,7 +1,5 @@
 # Informe de Accesibilidad 🔍
-
-Este reporte contiene el análisis de accesibilidad realizado utilizando la herramienta de pruebas de accesibilidad de Android.
----
+> Este reporte contiene el análisis de accesibilidad realizado utilizando la herramienta de pruebas de accesibilidad de Android.
 
 ## Problemas Detectados y Soluciones Implementadas
 
