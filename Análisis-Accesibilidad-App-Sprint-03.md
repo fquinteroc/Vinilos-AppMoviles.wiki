@@ -3,7 +3,8 @@
 
 ## Problemas Detectados y Soluciones Implementadas
 
-### 1. **Mejoras en la accesibilidad de las imágenes**: La propiedad contentDescription permite que herramientas como lectores de pantalla proporcionen información útil sobre la imagen, lo cual es esencial para usuarios con discapacidades visuales.
+### 1. **Mejoras en la accesibilidad de las imágenes**: 
+Implementación de la propiedad contentDescription la cual permite que herramientas como lectores de pantalla proporcionen información útil sobre la imagen, lo cual es esencial para usuarios con discapacidades visuales.
 
 ---
 
