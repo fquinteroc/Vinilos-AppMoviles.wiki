@@ -1,10 +1,8 @@
-# Resultado 
-
-Estrategia de Pruebas
+# Resultado Estrategia de Pruebas
 
 | Formato | Enlace |
 |---------|--------|
-| 📥 Documento PDF | [Ver en PDF](https://github.com/user-attachments/files/17942528/Resultados.de.la.estrategia.de.Prueba.-.Sprint.3.pdf) |
+| 📥 Documento PDF | [Ver en PDF](https://github.com/user-attachments/files/17965398/Resultados.de.la.estrategia.de.Prueba.-.Sprint.3.1.pdf) |
 | Documento Word | [Ver en línea](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/EYMvW0ZZWMxKqT-10m-jtKwBAOFAS5Y8IhCO3dzcsWNoJA?e=w8X6cW) |
 
 ---
