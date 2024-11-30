@@ -1,4 +1,4 @@
-# Reporte de Perfilamiento - (PENDIENTE)
+# Reporte de Perfilamiento
 
 | Formato | Enlace |
 |---------|--------|
