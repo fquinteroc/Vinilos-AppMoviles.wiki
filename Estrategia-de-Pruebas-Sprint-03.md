@@ -2,7 +2,7 @@
 
 | Formato | Enlace |
 |---------|--------|
-| 📥 Documento PDF | [Descargar PDF]() |
+| 📥 Documento PDF | [Descargar PDF](https://github.com/user-attachments/files/17965395/Estrategia.de.Pruebas.-.Sprint.3.pdf) |
 | Documento Word | [Ver en Línea](https://uniandes-my.sharepoint.com/:w:/g/personal/f_quinteroc_uniandes_edu_co/ERyNUqZjaEtEp8dXNJJSXLgBvSUL92ynEQH2nLZQ5v34qg?e=ACeTaA) |
 
 **Nota**: 
