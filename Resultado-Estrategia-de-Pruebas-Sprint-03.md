@@ -16,3 +16,4 @@
 | 🛠️ **Pruebas Manuales**          | [📂 Pruebas Manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/f_quinteroc_uniandes_edu_co/ERnR3OIrQ_RMpAwTVxZj2C4BDLib-MS3ih3mXcrP5Uw52Q?e=4bK3VH)            |
 | 🎥 **Videos Pruebas Manuales**   | [🎥 Videos Pruebas Manuales](https://uniandes-my.sharepoint.com/:f:/g/personal/f_quinteroc_uniandes_edu_co/ElRWLKHYVBNEpwYgaIF5sxgBaxx9oMUkMlx_JgDTl8tcDA?e=983MWG)      |
 | 🔍 **Análisis de Accesibilidad**   | [🔍 Análisis de Accesibilidad de la App](Análisis-Accesibilidad-App-Sprint-03) |
+| 🤖 **Video Ejecución Pruebas E2E**   | [🤖 Pruebas E2E](https://uniandes-my.sharepoint.com/:v:/g/personal/f_quinteroc_uniandes_edu_co/EShnGKisrcVEsYaQb2kYzk0Bbua_MshUTdzlQQghQ5w5MQ?e=H2i1d4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
